@@ -100,6 +100,511 @@
    }
   ]
  },
+ "/blog/kenya-vasp-act-for-businesses": {
+  "head": {
+   "title": "Kenya's VASP Act: what it means for businesses that use stablecoins | ElementPay",
+   "description": "Kenya now licenses virtual asset service providers. What the VASP Act covers, what changed on 4 November 2026, and what to check before you pay or get paid in USDT or USDC.",
+   "canonical": "/blog/kenya-vasp-act-for-businesses",
+   "alternates": {},
+   "og": {
+    "type": "article",
+    "site_name": "ElementPay",
+    "title": "Kenya's VASP Act: what it means for businesses that use stablecoins | ElementPay",
+    "description": "Kenya now licenses virtual asset service providers. What the VASP Act covers, what changed on 4 November 2026, and what to check before you pay or get paid in USDT or USDC.",
+    "url": "https://www.elementpay.net/blog/kenya-vasp-act-for-businesses",
+    "image": "https://www.elementpay.net/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "ElementPay: stablecoin and cross-border payments for Africa"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://www.elementpay.net/og-image.png"
+   }
+  },
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "Kenya's VASP Act: what it means for businesses that use stablecoins",
+      "description": "Kenya now licenses virtual asset service providers. What the VASP Act covers, what changed on 4 November 2026, and what to check before you pay or get paid in USDT or USDC.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+       "@type": "Organization",
+       "name": "ElementPay Team"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "ElementPay",
+       "url": "https://www.elementpay.net"
+      },
+      "keywords": "VASP Act, Kenya, Compliance, Stablecoins",
+      "mainEntityOfPage": "https://www.elementpay.net/blog/kenya-vasp-act-for-businesses",
+      "image": "https://www.elementpay.net/og-image.png"
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "What is the VASP Act in Kenya?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "A 2025 law that requires virtual asset service providers in Kenya, such as exchanges, brokers and custody providers, to be licensed by the Central Bank of Kenya or the Capital Markets Authority."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "When did the VASP Act transition period end?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Providers already operating when the Act took effect on 4 November 2025 had one year to comply, so the transition period ended on 4 November 2026."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Does my company need a VASP licence to pay suppliers in USDT?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Usually not. The Act regulates providers that handle virtual assets for others. A company paying its own suppliers through a provider is a customer, but should take legal advice if it holds or transfers virtual assets for other people."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.elementpay.net/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.elementpay.net/blog"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kenya's VASP Act: what it means for businesses that use stablecoins",
+        "item": "https://www.elementpay.net/blog/kenya-vasp-act-for-businesses"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/send-money-usa-to-kenya": {
+  "head": {
+   "title": "How to send money from the USA to Kenya: M-Pesa, bank and stablecoin options | ElementPay",
+   "description": "A guide for US businesses paying suppliers, contractors and staff in Kenya: M-Pesa, Airtel Money and bank payouts, the 2026 US remittance tax, and USDC funding.",
+   "canonical": "/blog/send-money-usa-to-kenya",
+   "alternates": {},
+   "og": {
+    "type": "article",
+    "site_name": "ElementPay",
+    "title": "How to send money from the USA to Kenya: M-Pesa, bank and stablecoin options | ElementPay",
+    "description": "A guide for US businesses paying suppliers, contractors and staff in Kenya: M-Pesa, Airtel Money and bank payouts, the 2026 US remittance tax, and USDC funding.",
+    "url": "https://www.elementpay.net/blog/send-money-usa-to-kenya",
+    "image": "https://www.elementpay.net/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "ElementPay: stablecoin and cross-border payments for Africa"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://www.elementpay.net/og-image.png"
+   }
+  },
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "How to send money from the USA to Kenya: M-Pesa, bank and stablecoin options",
+      "description": "A guide for US businesses paying suppliers, contractors and staff in Kenya: M-Pesa, Airtel Money and bank payouts, the 2026 US remittance tax, and USDC funding.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+       "@type": "Organization",
+       "name": "ElementPay Team"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "ElementPay",
+       "url": "https://www.elementpay.net"
+      },
+      "keywords": "Kenya, M-Pesa, USD to KES, USDC",
+      "mainEntityOfPage": "https://www.elementpay.net/blog/send-money-usa-to-kenya",
+      "image": "https://www.elementpay.net/og-image.png"
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "What is the best way for a business to send money from the USA to Kenya?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "For most individual recipients, a payout to their M-Pesa wallet in KES. For suppliers and larger amounts, a transfer to their Kenyan bank account."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Does the 1% US remittance tax apply to business payments to Kenya?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "It applies to transfers funded with cash or similar physical instruments. Transfers funded from a US bank account or a US-issued debit or credit card are excluded."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Can I send USDC and have it arrive as KES on M-Pesa?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Yes. ElementPay converts USDC to KES and pays the M-Pesa wallet, with the KES amount shown before you confirm."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.elementpay.net/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.elementpay.net/blog"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to send money from the USA to Kenya: M-Pesa, bank and stablecoin options",
+        "item": "https://www.elementpay.net/blog/send-money-usa-to-kenya"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/mpesa-b2c-api-daraja-vs-aggregator": {
+  "head": {
+   "title": "M-Pesa B2C API: going direct with Daraja or using an aggregator | ElementPay",
+   "description": "How businesses send money to M-Pesa wallets at scale: what Safaricom's Daraja B2C API needs to go live, and when a payout aggregator is the simpler route.",
+   "canonical": "/blog/mpesa-b2c-api-daraja-vs-aggregator",
+   "alternates": {},
+   "og": {
+    "type": "article",
+    "site_name": "ElementPay",
+    "title": "M-Pesa B2C API: going direct with Daraja or using an aggregator | ElementPay",
+    "description": "How businesses send money to M-Pesa wallets at scale: what Safaricom's Daraja B2C API needs to go live, and when a payout aggregator is the simpler route.",
+    "url": "https://www.elementpay.net/blog/mpesa-b2c-api-daraja-vs-aggregator",
+    "image": "https://www.elementpay.net/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "ElementPay: stablecoin and cross-border payments for Africa"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://www.elementpay.net/og-image.png"
+   }
+  },
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "M-Pesa B2C API: going direct with Daraja or using an aggregator",
+      "description": "How businesses send money to M-Pesa wallets at scale: what Safaricom's Daraja B2C API needs to go live, and when a payout aggregator is the simpler route.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+       "@type": "Organization",
+       "name": "ElementPay Team"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "ElementPay",
+       "url": "https://www.elementpay.net"
+      },
+      "keywords": "M-Pesa, Daraja, B2C, Payouts",
+      "mainEntityOfPage": "https://www.elementpay.net/blog/mpesa-b2c-api-daraja-vs-aggregator",
+      "image": "https://www.elementpay.net/og-image.png"
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "What is the M-Pesa B2C API?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Safaricom's API for sending money from a business M-Pesa account to people's wallets, used for salaries, refunds, commissions and other payouts."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Can I use my paybill number for B2C payments?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Not as it is. A paybill set up for collections cannot use the B2C API. Safaricom enables B2C on a shortcode that can disburse funds, which can mean a new shortcode or converting an existing one."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Do I need my own Safaricom shortcode to pay M-Pesa wallets through ElementPay?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "No. ElementPay sends the payout, and your business funds one ElementPay balance."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.elementpay.net/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.elementpay.net/blog"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "M-Pesa B2C API: going direct with Daraja or using an aggregator",
+        "item": "https://www.elementpay.net/blog/mpesa-b2c-api-daraja-vs-aggregator"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/pesalink-vs-mpesa-for-business": {
+  "head": {
+   "title": "PesaLink vs M-Pesa: which rail to use for business payments in Kenya | ElementPay",
+   "description": "When to pay Kenyan recipients by M-Pesa and when by PesaLink bank transfer: limits, typical uses and what to check for suppliers and payroll.",
+   "canonical": "/blog/pesalink-vs-mpesa-for-business",
+   "alternates": {},
+   "og": {
+    "type": "article",
+    "site_name": "ElementPay",
+    "title": "PesaLink vs M-Pesa: which rail to use for business payments in Kenya | ElementPay",
+    "description": "When to pay Kenyan recipients by M-Pesa and when by PesaLink bank transfer: limits, typical uses and what to check for suppliers and payroll.",
+    "url": "https://www.elementpay.net/blog/pesalink-vs-mpesa-for-business",
+    "image": "https://www.elementpay.net/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "ElementPay: stablecoin and cross-border payments for Africa"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://www.elementpay.net/og-image.png"
+   }
+  },
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "PesaLink vs M-Pesa: which rail to use for business payments in Kenya",
+      "description": "When to pay Kenyan recipients by M-Pesa and when by PesaLink bank transfer: limits, typical uses and what to check for suppliers and payroll.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+       "@type": "Organization",
+       "name": "ElementPay Team"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "ElementPay",
+       "url": "https://www.elementpay.net"
+      },
+      "keywords": "PesaLink, M-Pesa, Kenya, Bank transfers",
+      "mainEntityOfPage": "https://www.elementpay.net/blog/pesalink-vs-mpesa-for-business",
+      "image": "https://www.elementpay.net/og-image.png"
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "Is PesaLink better than M-Pesa for business payments?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "It depends on the recipient. PesaLink suits bank accounts and larger amounts; M-Pesa suits individuals who are paid to a phone number."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "What is the PesaLink transaction limit?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Up to KES 999,999 per transaction, though each bank can set a lower limit."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Can one payout run include both M-Pesa and bank payments?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Yes. With ElementPay, each line in a bulk file can go to a wallet or a bank account."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.elementpay.net/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.elementpay.net/blog"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PesaLink vs M-Pesa: which rail to use for business payments in Kenya",
+        "item": "https://www.elementpay.net/blog/pesalink-vs-mpesa-for-business"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/receive-international-payments-kenya": {
+  "head": {
+   "title": "How Kenyan businesses receive international payments | ElementPay",
+   "description": "The main ways a business in Kenya gets paid by clients abroad: international wires, multi-currency accounts and USDC or USDT, and what to check for each.",
+   "canonical": "/blog/receive-international-payments-kenya",
+   "alternates": {},
+   "og": {
+    "type": "article",
+    "site_name": "ElementPay",
+    "title": "How Kenyan businesses receive international payments | ElementPay",
+    "description": "The main ways a business in Kenya gets paid by clients abroad: international wires, multi-currency accounts and USDC or USDT, and what to check for each.",
+    "url": "https://www.elementpay.net/blog/receive-international-payments-kenya",
+    "image": "https://www.elementpay.net/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "ElementPay: stablecoin and cross-border payments for Africa"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://www.elementpay.net/og-image.png"
+   }
+  },
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "How Kenyan businesses receive international payments",
+      "description": "The main ways a business in Kenya gets paid by clients abroad: international wires, multi-currency accounts and USDC or USDT, and what to check for each.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+       "@type": "Organization",
+       "name": "ElementPay Team"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "ElementPay",
+       "url": "https://www.elementpay.net"
+      },
+      "keywords": "Kenya, Collections, USD accounts, Stablecoins",
+      "mainEntityOfPage": "https://www.elementpay.net/blog/receive-international-payments-kenya",
+      "image": "https://www.elementpay.net/og-image.png"
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "How can a business in Kenya receive payments from abroad?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "By international wire into a Kenyan bank account, into a multi-currency business account, or in stablecoins such as USDC and USDT."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Can a Kenyan business hold US dollars?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Yes. A USD account lets you hold dollars and convert to KES when you choose. ElementPay offers business accounts in 30 currencies alongside USDC and USDT balances."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Do I need to convert foreign payments to KES straight away?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "No. With a multi-currency account you can hold USD, EUR or GBP and convert when you need shillings."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.elementpay.net/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.elementpay.net/blog"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How Kenyan businesses receive international payments",
+        "item": "https://www.elementpay.net/blog/receive-international-payments-kenya"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "/blog": {
   "head": {
    "title": "Blog: guides to payments, mobile money and stablecoins in emerging markets",
@@ -129,6 +634,36 @@
     "name": "ElementPay Blog",
     "url": "https://www.elementpay.net/blog",
     "blogPost": [
+     {
+      "@type": "BlogPosting",
+      "headline": "Kenya's VASP Act: what it means for businesses that use stablecoins",
+      "url": "https://www.elementpay.net/blog/kenya-vasp-act-for-businesses",
+      "datePublished": "2026-12-15"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "How to send money from the USA to Kenya: M-Pesa, bank and stablecoin options",
+      "url": "https://www.elementpay.net/blog/send-money-usa-to-kenya",
+      "datePublished": "2026-12-15"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "M-Pesa B2C API: going direct with Daraja or using an aggregator",
+      "url": "https://www.elementpay.net/blog/mpesa-b2c-api-daraja-vs-aggregator",
+      "datePublished": "2026-12-15"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "PesaLink vs M-Pesa: which rail to use for business payments in Kenya",
+      "url": "https://www.elementpay.net/blog/pesalink-vs-mpesa-for-business",
+      "datePublished": "2026-12-15"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "How Kenyan businesses receive international payments",
+      "url": "https://www.elementpay.net/blog/receive-international-payments-kenya",
+      "datePublished": "2026-12-15"
+     },
      {
       "@type": "BlogPosting",
       "headline": "How to send money from the UK to Kenya: M-Pesa, bank and stablecoin options",
